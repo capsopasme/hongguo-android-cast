@@ -1,0 +1,80 @@
+package io.github.jackotom.hongguo.android;
+
+import android.app.Activity;
+import android.net.Uri;
+import org.json.JSONObject;
+
+/** Bridge to the tvNative-only software decoder layer (libVLC, which ships an HEVC software
+ *  decoder). Loaded reflectively so the phone/TV flavors, which do not ship the decoder,
+ *  compile and run unchanged. */
+final class SoftDecoder {
+    /** PlayerActivity-side callbacks for the decoder layer's lifecycle. */
+    interface Host {
+        JSONObject series();
+        JSONObject episode();
+        void onSoftEnded();                                  // one episode finished; player queues the next
+        void onSoftClosed();                                 // user dismissed the overlay
+        void onSoftProgress(long positionMs, long durationMs);
+        void onSoftFailed(String message);                   // software decode could not play either
+    }
+    private SoftDecoder() {}
+    private static Class<?> resolveLayerClass() {
+        try { return Class.forName("io.github.jackotom.hongguo.android.VlcSoftLayer"); }
+        catch (Throwable ignored) {}
+        try { return Class.forName("io.github.jackotom.hongguo.android.Media3VodLayer"); }
+        catch (Throwable ignored) {}
+        return null;
+    }
+    static boolean available() {
+        return resolveLayerClass() != null;
+    }
+    static String label() {
+        Class<?> cls = resolveLayerClass();
+        if (cls != null && cls.getSimpleName().startsWith("Media3")) return "Media3 兼容解码";
+        return "内置软解";
+    }
+    /** Builds and shows the overlay. Returns the layer handle, or null when the layer failed to start. */
+    static Object start(Host host, Activity activity, Uri uri, String userAgent, String referer, long startAtMs, String title) {
+        try {
+            Class<?> type = resolveLayerClass();
+            if (type == null) return null;
+            Object layer = type.getDeclaredConstructor().newInstance();
+            boolean shown = (Boolean) type.getMethod("start", SoftDecoder.Host.class, Activity.class, Uri.class, String.class, String.class, long.class, String.class)
+                .invoke(layer, host, activity, uri, userAgent, referer, startAtMs, title);
+            return shown ? layer : null;
+        } catch (Throwable error) { return null; }
+    }
+    static void flushProgress(Object layer) {
+        if (layer == null) return;
+        try { layer.getClass().getMethod("flushProgress").invoke(layer); } catch (Throwable ignored) { }
+    }
+    static void stop(Object layer) {
+        if (layer == null) return;
+        try { layer.getClass().getMethod("stop").invoke(layer); } catch (Throwable ignored) { }
+    }
+    static boolean isPlaying(Object layer) {
+        if (layer == null) return false;
+        try { return Boolean.TRUE.equals(layer.getClass().getMethod("isPlaying").invoke(layer)); }
+        catch (Throwable ignored) { return false; }
+    }
+    static void setPlaying(Object layer, boolean play) {
+        if (layer == null) return;
+        try { layer.getClass().getMethod("setPlaying", boolean.class).invoke(layer, play); }
+        catch (Throwable ignored) { }
+    }
+    static void seekTo(Object layer, long positionMs) {
+        if (layer == null) return;
+        try { layer.getClass().getMethod("seekTo", long.class).invoke(layer, positionMs); }
+        catch (Throwable ignored) { }
+    }
+    static long currentPositionMs(Object layer) {
+        if (layer == null) return 0L;
+        try { Object v = layer.getClass().getMethod("currentPositionMs").invoke(layer); return v instanceof Number ? ((Number) v).longValue() : 0L; }
+        catch (Throwable ignored) { return 0L; }
+    }
+    static long durationMs(Object layer) {
+        if (layer == null) return 0L;
+        try { Object v = layer.getClass().getMethod("durationMs").invoke(layer); return v instanceof Number ? ((Number) v).longValue() : 0L; }
+        catch (Throwable ignored) { return 0L; }
+    }
+}
