@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "repo": "skydeadpeng/hongguo-android-cast",
   "branch": "main",
-  "updatedAt": "2026-12-08T06:37:20.082Z",
+  "updatedAt": "2026-12-09T04:29:49.255Z",
   "stats": {
     "provinceCount": 29,
     "playlistCount": 55,
-    "totalStreams": 16600,
-    "ipv4Streams": 14910,
+    "totalStreams": 16598,
+    "ipv4Streams": 14908,
     "ipv6Streams": 1690
   },
   "provinces": [
@@ -364,12 +364,12 @@
             "name": "江苏联通单播",
             "file": "iptv/isp/jiangsu-unicom.m3u",
             "url": "https://raw.githubusercontent.com/skydeadpeng/hongguo-android-cast/main/iptv/isp/jiangsu-unicom.m3u",
-            "channelCount": 183,
-            "streamCount": 227,
-            "ipv4Count": 227,
+            "channelCount": 182,
+            "streamCount": 225,
+            "ipv4Count": 225,
             "ipv6Count": 0,
-            "sha256": "df5e9b6e6c9354e31e50d0aa8d6db09db409861a37a13678d30264112abc4fbb",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "10ddb047086db06da8bfe07f7ddc066a546c6b39d05dd48a617034a9d5870933",
+            "updatedAt": "2026-12-09T04:29:49.255Z",
             "upstreams": [
               "JSLT",
               "lesca",
