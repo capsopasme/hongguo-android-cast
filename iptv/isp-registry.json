@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repo": "skydeadpeng/hongguo-android-cast",
   "branch": "main",
-  "updatedAt": "2026-12-17T23:16:57.473Z",
+  "updatedAt": "2026-12-20T22:59:08.275Z",
   "stats": {
     "provinceCount": 29,
     "playlistCount": 55,
@@ -104,8 +104,8 @@
             "streamCount": 314,
             "ipv4Count": 314,
             "ipv6Count": 0,
-            "sha256": "06e5f876ad1e8cf2986c59c1c639753ecd1ee16d95738ae55d17db3ddd7881b2",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "2554cbed0e070887e2a4474677da93b9e7360533c75336cc257c80d35b77ffbf",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "fanjunjia",
               "sumingyd"
@@ -173,8 +173,8 @@
             "streamCount": 86,
             "ipv4Count": 86,
             "ipv6Count": 0,
-            "sha256": "4c0e51e4ed697ff01be745b81f7bea9c76cd1c8d5e6a662a101a7c1c638aef92",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "ec9190da909a84f90781977b4ed72682cd32ebb7a0c106b18df467d3aae4506a",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd"
             ]
@@ -227,8 +227,8 @@
             "streamCount": 534,
             "ipv4Count": 255,
             "ipv6Count": 279,
-            "sha256": "30cc6dc5dda72af84b39ec918a1a410dd681e36c1d5f490227120da94738573b",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "b932a3430bada6cf1fd7b995580213720327701e72bc7f9acba7f7b393f7500e",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-hhht",
@@ -324,8 +324,8 @@
             "streamCount": 395,
             "ipv4Count": 395,
             "ipv6Count": 0,
-            "sha256": "fa2fb807c70fde82fc561e807d5ecb65bfc3b17cf49e80951456dfabefb18f88",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "51f8cbeeef3988257a480591447d0f301b5417185cbd1e1caf41956f3211e683",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-cdn"
@@ -368,8 +368,8 @@
             "streamCount": 225,
             "ipv4Count": 225,
             "ipv6Count": 0,
-            "sha256": "10ddb047086db06da8bfe07f7ddc066a546c6b39d05dd48a617034a9d5870933",
-            "updatedAt": "2026-12-09T04:29:49.255Z",
+            "sha256": "adea74e1ca804a730c87c7cb7a5436c970c24c99d733d8ca666363d7c66a5dc5",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "JSLT",
               "lesca",
@@ -386,8 +386,8 @@
             "streamCount": 1500,
             "ipv4Count": 933,
             "ipv6Count": 567,
-            "sha256": "ee4f8263bc891a79a76aec4aa65c9d7d207b3305bfdf3985524c9c2d92b9e78a",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "cd1f8e3fff137d8960de6f075a71382e74877301e7574dd41a3c7a8c5df6b74a",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "cicivi",
               "0x1301FDF",
@@ -417,8 +417,8 @@
             "streamCount": 228,
             "ipv4Count": 228,
             "ipv6Count": 0,
-            "sha256": "fa79706a00ceed50fedda10f47290d185cd16f0400f91b9b359e3f199d596242",
-            "updatedAt": "2026-12-17T23:16:57.473Z",
+            "sha256": "e96d00047cfd0b7e669fef84ae8be8474161b71e7db22fd08a6246ec406cdacb",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-hz"
@@ -434,8 +434,8 @@
             "streamCount": 501,
             "ipv4Count": 501,
             "ipv6Count": 0,
-            "sha256": "c540d47001fb5ebe624ebd5bedd7b8fde2a7780e1cef6100d929c3c3ebbd9e13",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "6ecea5b61d83e727b174a6deac2c667db789eccd66f90b0fcf9ce33b251165fd",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-cdn"
@@ -493,8 +493,8 @@
             "streamCount": 220,
             "ipv4Count": 220,
             "ipv6Count": 0,
-            "sha256": "83abc9cc200aa0aeb349c2eb0d911052090c868a9f004970d776f02f17aff398",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "4c62a688d9373208d035ce4b7a32b3898619c129d731d7c2b42eff17c629ca16",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd"
             ]
@@ -535,8 +535,8 @@
             "streamCount": 113,
             "ipv4Count": 113,
             "ipv6Count": 0,
-            "sha256": "a1820424bf474d56832312502786af8ffbd23efcbfddd05362f4cbf3874212c4",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "0daa0cf4bd4663903e079fedd36dee6fd9c2417484c77d5ea8b5198f8ee6aece",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "zengzw81"
@@ -552,8 +552,8 @@
             "streamCount": 394,
             "ipv4Count": 394,
             "ipv6Count": 0,
-            "sha256": "ff53772c2b6c22de74110e031a304af3ee71dffbfc30275db9745dfdf4b957e1",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "e900e81f6267700774c189732f31f60135b27b967f325780f8ec09d47e80e29e",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-cdn"
@@ -611,8 +611,8 @@
             "streamCount": 294,
             "ipv4Count": 294,
             "ipv6Count": 0,
-            "sha256": "59d20f0b14bacffac2624107c8a111dfeda3bc35af3ba420faed43d25d88a2dc",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "c2ed9f7f6a28cb21d42ccd117987cbf8cdcabd9e12386758169a25762c28d27e",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-cdn"
@@ -654,8 +654,8 @@
             "streamCount": 271,
             "ipv4Count": 271,
             "ipv6Count": 0,
-            "sha256": "227dc4b14cf3418bf07a7e03b763b0ba6cda6c085aa603310e68d4f9f8fdab42",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "4dffeab7ebc4feec7cfd2701b07e69849d01cb010a9b3ad5c8de5ad947fc6aa8",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd"
             ]
@@ -687,8 +687,8 @@
             "streamCount": 440,
             "ipv4Count": 440,
             "ipv6Count": 0,
-            "sha256": "05f5cf935c9e922223d5c28a3832c7a30245e987fa0678938dd5058fe1855c1e",
-            "updatedAt": "2026-12-15T14:53:49.647Z",
+            "sha256": "178606a9029f153f745d5e3f7852ee82c8d98b29efe2556d551723965cf028ab",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "sumingyd-taian",
@@ -716,8 +716,8 @@
             "streamCount": 156,
             "ipv4Count": 156,
             "ipv6Count": 0,
-            "sha256": "fbe09b85628875d60ff953bd6c3e0977e938cdc99d5899c93437f049092a64c5",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "ec6a50bcf72ad4b493c75b871428c11aa8ecc799c3024f2cc97fa1a0b1643211",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd"
             ]
@@ -761,8 +761,8 @@
             "streamCount": 1500,
             "ipv4Count": 1500,
             "ipv6Count": 0,
-            "sha256": "d540c5dd7f986dd4c440cde7c2857e47db185d96d27205e4cd44bbe9adf2947f",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "a8775359da6fcbe2ba9319f7fecd93fb30b8bf8ae93a4e88873ea1a9ffe7d0ad",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-cdn2",
@@ -789,8 +789,8 @@
             "streamCount": 1016,
             "ipv4Count": 861,
             "ipv6Count": 155,
-            "sha256": "db7bc86f1e8588354321f6d62fca70fafe1b95abe950d80b7c5990cccc39c71b",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "b11516ad6c7e552e976548963a15baed04a1973bf00faa4a1d12943f1dc8036c",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "tianunusual-v6"
@@ -832,8 +832,8 @@
             "streamCount": 271,
             "ipv4Count": 271,
             "ipv6Count": 0,
-            "sha256": "f5b170d5bd2823c43a74a5b3986c179236149a7616e8c65dd946270afe92be96",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "29c453fe7b9508b520f668a5a5fcfd7db906c1b057a15d2f93cff285add7dd85",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-gz"
@@ -918,8 +918,8 @@
             "streamCount": 335,
             "ipv4Count": 335,
             "ipv6Count": 0,
-            "sha256": "9466dbfa50e2195c1a958daab717e557b4d27d196a1bbe29f9a5a69a5e310a24",
-            "updatedAt": "2026-12-15T14:53:49.647Z",
+            "sha256": "cc8184491268addd0592980dae36d3da5eff4465031699f469c9c129df7824a1",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "laobaitv-cd",
@@ -936,8 +936,8 @@
             "streamCount": 139,
             "ipv4Count": 139,
             "ipv6Count": 0,
-            "sha256": "4d1011e05274b835ab07661a519cf193baf141f0868fb2b32701ad8f55beb732",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "3da12fb466651ed8179b665f5839b0bf88fc0f82f54d7f87d8857c27d3eb1a2e",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd"
             ]
@@ -996,8 +996,8 @@
             "streamCount": 336,
             "ipv4Count": 336,
             "ipv6Count": 0,
-            "sha256": "084fb4e667bddd5378ccb205de14fdad73aee23546bbea7385d2bc1836cd621e",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "e1cfa37d076ec7460b3cdd98f71f2d40135d42302757c3890b9005ac4e257306",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-cdn"
@@ -1076,8 +1076,8 @@
             "streamCount": 259,
             "ipv4Count": 259,
             "ipv6Count": 0,
-            "sha256": "ba5ce68f76824e5fab4df2e1f5de124063876f605efe6047225ced776f98466c",
-            "updatedAt": "2026-12-13T08:20:56.265Z",
+            "sha256": "6f9a5b41824a3a2a62b13de033f79f4aefddeec727fd3f239874c8a31b476b7d",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-cdn"
@@ -1119,8 +1119,8 @@
             "streamCount": 308,
             "ipv4Count": 299,
             "ipv6Count": 9,
-            "sha256": "14de38666b0f6daea68be3a550542e6d0ba03b3ae90f640bd58e08bc03dea881",
-            "updatedAt": "2026-12-08T06:37:20.082Z",
+            "sha256": "39fabd5c85d6c82c8477f8b38e89d0a4dbd2e6b5c737f356d672e38f6930a766",
+            "updatedAt": "2026-12-20T22:59:08.275Z",
             "upstreams": [
               "sumingyd",
               "myiptv-lz"
